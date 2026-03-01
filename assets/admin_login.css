@@ -1,0 +1,346 @@
+/* ========================================
+   ADMIN LOGIN CSS - Professional Dark Theme
+   Consistent with dashboard and other system pages
+   ======================================== */
+
+/* ========== BODY & BACKGROUND ========== */
+.admin-body {
+    background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+    color: #f2f2f2;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ========== CONTAINER & CARD ========== */
+.admin-container {
+    width: 100%;
+    max-width: 380px;
+}
+
+.admin-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.admin-card:hover {
+    border-color: rgba(148, 163, 184, 0.3);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== HEADING & SUBTITLE ========== */
+.admin-heading {
+    font-size: 28px;
+    font-weight: 700;
+    color: #f2f2f2;
+    margin: 0 0 8px 0;
+    padding: 0;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+.admin-subtitle {
+    font-size: 13px;
+    color: rgba(242, 242, 242, 0.6);
+    text-align: center;
+    margin: 0 0 28px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    font-weight: 500;
+}
+
+/* ========== ERROR MESSAGE ========== */
+.admin-error {
+    background: rgba(239, 68, 68, 0.15);
+    color: #fca5a5;
+    border: 1px solid rgba(239, 68, 68, 0.4);
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* ========== FORM ========== */
+.admin-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* ========== FORM GROUP ========== */
+.admin-form-group {
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+}
+
+.admin-form-group:last-of-type {
+    margin-bottom: 28px;
+}
+
+/* ========== LABELS ========== */
+.admin-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(242, 242, 242, 0.9);
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+/* ========== INPUT FIELDS ========== */
+.admin-input {
+    padding: 12px 14px;
+    background-color: rgba(42, 42, 62, 0.8);
+    border: 1.5px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    color: #f2f2f2;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.admin-input::placeholder {
+    color: rgba(242, 242, 242, 0.4);
+}
+
+.admin-input:focus {
+    outline: none;
+    background-color: rgba(42, 42, 62, 0.95);
+    border-color: rgba(0, 255, 200, 0.6);
+    box-shadow: 0 0 12px rgba(0, 255, 200, 0.2);
+}
+
+.admin-input:hover:not(:focus) {
+    border-color: rgba(148, 163, 184, 0.4);
+    background-color: rgba(42, 42, 62, 0.85);
+}
+
+/* ========== BUTTON ========== */
+.admin-button {
+    padding: 12px 28px;
+    background: linear-gradient(135deg, #00ffc8 0%, #00d4aa 100%);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    box-shadow: 0 4px 12px rgba(0, 255, 200, 0.25);
+}
+
+.admin-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 255, 200, 0.35);
+}
+
+.admin-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 255, 200, 0.25);
+}
+
+.admin-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.admin-button:focus {
+    outline: none;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Mobile (768px and below) */
+@media (max-width: 768px) {
+    .admin-body {
+        padding: 16px;
+        min-height: 100vh;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .admin-container {
+        max-width: 93%;
+        width: 100%;
+    }
+
+    .admin-card {
+        padding: 26px;
+        border-radius: 10px;
+    }
+
+    .admin-heading {
+        font-size: 26px;
+        margin-bottom: 6px;
+    }
+
+    .admin-subtitle {
+        font-size: 12px;
+        margin-bottom: 24px;
+    }
+
+    .admin-form-group {
+        margin-bottom: 20px;
+    }
+
+    .admin-form-group:last-of-type {
+        margin-bottom: 24px;
+    }
+
+    .admin-label {
+        font-size: 12px;
+        margin-bottom: 7px;
+    }
+
+    .admin-input {
+        padding: 11px 13px;
+        font-size: 13px;
+        width: 100%;
+    }
+
+    .admin-button {
+        padding: 11px 24px;
+        font-size: 13px;
+        width: 100%;
+    }
+
+    .admin-error {
+        padding: 10px 12px;
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+}
+
+/* Small phones (480px and below) */
+@media (max-width: 480px) {
+    .admin-body {
+        padding: 14px;
+        min-height: 100vh;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .admin-container {
+        max-width: 94%;
+        width: 100%;
+    }
+
+    .admin-card {
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    .admin-heading {
+        font-size: 24px;
+        margin-bottom: 6px;
+        letter-spacing: -0.3px;
+    }
+
+    .admin-subtitle {
+        font-size: 11px;
+        margin-bottom: 22px;
+        letter-spacing: 0.7px;
+    }
+
+    .admin-form-group {
+        margin-bottom: 18px;
+    }
+
+    .admin-form-group:last-of-type {
+        margin-bottom: 22px;
+    }
+
+    .admin-label {
+        font-size: 12px;
+        margin-bottom: 6px;
+        font-weight: 600;
+    }
+
+    .admin-input {
+        padding: 10px 12px;
+        font-size: 14px;
+        border-radius: 6px;
+        width: 100%;
+    }
+
+    .admin-input:focus {
+        box-shadow: 0 0 10px rgba(0, 255, 200, 0.2);
+    }
+
+    .admin-button {
+        padding: 11px 20px;
+        font-size: 13px;
+        letter-spacing: 0.5px;
+        border-radius: 6px;
+        width: 100%;
+    }
+
+    .admin-error {
+        padding: 10px 12px;
+        font-size: 12px;
+        margin-bottom: 18px;
+        border-radius: 6px;
+    }
+}
+
+/* Extra small phones (under 350px) */
+@media (max-width: 350px) {
+    .admin-body {
+        padding: 12px;
+    }
+
+    .admin-container {
+        max-width: 92%;
+    }
+
+    .admin-card {
+        padding: 18px;
+    }
+
+    .admin-heading {
+        font-size: 22px;
+    }
+
+    .admin-subtitle {
+        font-size: 10px;
+        margin-bottom: 18px;
+    }
+
+    .admin-form-group {
+        margin-bottom: 16px;
+    }
+
+    .admin-input {
+        padding: 9px 11px;
+        font-size: 13px;
+    }
+
+    .admin-button {
+        padding: 10px 18px;
+        font-size: 12px;
+    }
+
+    .admin-error {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+}

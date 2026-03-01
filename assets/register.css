@@ -1,0 +1,387 @@
+/* ========================================
+   REGISTER CSS - Professional Dark Modern Theme
+   Consistent with dashboard and check-in aesthetic
+   ======================================== */
+
+/* ========== BODY & BACKGROUND ========== */
+.reg-body {
+    background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+    color: #f2f2f2;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* ========== CONTAINER & CARD ========== */
+.reg-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.reg-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.reg-card:hover {
+    border-color: rgba(148, 163, 184, 0.3);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== HEADING ========== */
+.reg-heading {
+    font-size: 32px;
+    font-weight: 700;
+    color: #f2f2f2;
+    margin: 0 0 24px 0;
+    padding: 0;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+/* ========== MESSAGE SECTION ========== */
+.reg-message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+    box-sizing: border-box;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.reg-message.success {
+    background: #1fdd4b;
+    color: #142117;
+    border: 1px solid #9ae0aa;
+}
+
+.reg-message.error {
+    background: #e3bb37;
+    color: #141310;
+    border: 1px solid #ffeeba;
+}
+
+/* ========== FORM ========== */
+.reg-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* ========== FORM GROUP ========== */
+.reg-form-group {
+    margin-bottom: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.reg-form-group:last-of-type {
+    margin-bottom: 28px;
+}
+
+/* ========== LABELS ========== */
+.reg-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(242, 242, 242, 0.9);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+/* ========== INPUT FIELDS ========== */
+.reg-input {
+    padding: 14px 16px;
+    background-color: rgba(42, 42, 62, 0.8);
+    border: 1.5px solid rgba(148, 163, 184, 0.25);
+    border-radius: 8px;
+    color: #f2f2f2;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.reg-input::placeholder {
+    color: rgba(242, 242, 242, 0.5);
+}
+
+.reg-input:focus {
+    outline: none;
+    background-color: rgba(42, 42, 62, 0.95);
+    border-color: rgba(0, 255, 200, 0.6);
+    box-shadow: 0 0 12px rgba(0, 255, 200, 0.2);
+}
+
+.reg-input:hover:not(:focus) {
+    border-color: rgba(148, 163, 184, 0.4);
+    background-color: rgba(42, 42, 62, 0.85);
+}
+
+.reg-input:disabled {
+    background-color: rgba(42, 42, 62, 0.5);
+    color: rgba(242, 242, 242, 0.5);
+    cursor: not-allowed;
+    border-color: rgba(148, 163, 184, 0.15);
+}
+
+/* ========== BUTTON ========== */
+.reg-button {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #00ffc8 0%, #00d4aa 100%);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    box-shadow: 0 4px 12px rgba(0, 255, 200, 0.25);
+}
+
+.reg-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 255, 200, 0.35);
+}
+
+.reg-button:active:not(:disabled) {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 255, 200, 0.25);
+}
+
+.reg-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.reg-button:focus {
+    outline: none;
+}
+
+/* ========== HELPER TEXT ========== */
+.reg-helper-text {
+    font-size: 13px;
+    color: rgba(242, 242, 242, 0.6);
+    margin-top: 8px;
+    display: block;
+    font-weight: 400;
+}
+
+/* ========== LOGIN LINK ========== */
+.reg-footer {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+    text-align: center;
+    font-size: 14px;
+    color: rgba(242, 242, 242, 0.7);
+}
+
+.reg-footer-link {
+    color: #00ffc8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.reg-footer-link:hover {
+    color: #00d4aa;
+    text-decoration: underline;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+    .reg-body {
+        padding: 15px;
+        min-height: 100vh;
+    }
+
+    .reg-container {
+        max-width: 90%;
+    }
+
+    .reg-card {
+        padding: 28px;
+        border-radius: 12px;
+    }
+
+    .reg-heading {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .reg-form-group {
+        margin-bottom: 20px;
+    }
+
+    .reg-form-group:last-of-type {
+        margin-bottom: 24px;
+    }
+
+    .reg-label {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .reg-input {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .reg-button {
+        padding: 12px 24px;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+
+    .reg-message {
+        padding: 10px 14px;
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .reg-footer {
+        font-size: 13px;
+        margin-top: 20px;
+        padding-top: 16px;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    .reg-body {
+        padding: 12px;
+        min-height: 100vh;
+        justify-content: flex-start;
+        padding-top: 30px;
+    }
+
+    .reg-container {
+        max-width: 95%;
+        width: 100%;
+    }
+
+    .reg-card {
+        padding: 24px;
+        border-radius: 12px;
+        margin: 0 auto;
+    }
+
+    .reg-heading {
+        font-size: 24px;
+        margin-bottom: 18px;
+        letter-spacing: -0.3px;
+    }
+
+    .reg-form-group {
+        margin-bottom: 18px;
+    }
+
+    .reg-form-group:last-of-type {
+        margin-bottom: 22px;
+    }
+
+    .reg-label {
+        font-size: 12px;
+        margin-bottom: 8px;
+        font-weight: 600;
+    }
+
+    .reg-input {
+        padding: 11px 13px;
+        font-size: 15px;
+        border-radius: 6px;
+    }
+
+    .reg-input:focus {
+        box-shadow: 0 0 10px rgba(0, 255, 200, 0.2);
+    }
+
+    .reg-button {
+        padding: 12px 20px;
+        font-size: 13px;
+        letter-spacing: 0.5px;
+        border-radius: 6px;
+    }
+
+    .reg-message {
+        padding: 10px 12px;
+        font-size: 12px;
+        margin-bottom: 18px;
+        border-radius: 6px;
+    }
+
+    .reg-helper-text {
+        font-size: 12px;
+        margin-top: 6px;
+    }
+
+    .reg-footer {
+        font-size: 12px;
+        margin-top: 18px;
+        padding-top: 14px;
+    }
+}
+
+/* Extra small phones (under 350px) */
+@media (max-width: 350px) {
+    .reg-card {
+        padding: 20px;
+    }
+
+    .reg-heading {
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+    .reg-form-group {
+        margin-bottom: 16px;
+    }
+
+    .reg-input {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .reg-button {
+        padding: 11px 18px;
+        font-size: 12px;
+    }
+
+    .reg-message {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+}

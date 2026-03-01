@@ -1,0 +1,386 @@
+/* ========================================
+   SCAN CSS - Professional Dark Modern Theme
+   Gym Check-In / QR Entry Point
+   ======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=SN+Pro:ital,wght@0,200..900;1,200..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+/* ========== BODY & BACKGROUND ========== */
+.scan-body {
+    background: linear-gradient(145deg, #1a1a2e 0%, #16213e 100%);
+    color: #f2f2f2;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    padding: 20px;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* ========== CONTAINER & CARD ========== */
+.scan-container {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.scan-card {
+    background: rgba(30, 41, 59, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.2);
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+}
+
+.scan-card:hover {
+    border-color: rgba(148, 163, 184, 0.3);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ========== HEADING & SUBTITLE ========== */
+.scan-heading {
+    font-size: 32px;
+    font-weight: 700;
+    color: #f2f2f2;
+    margin: 0 0 8px 0;
+    padding: 0;
+    text-align: center;
+    letter-spacing: -0.5px;
+}
+
+.scan-subtitle {
+    font-size: 14px;
+    color: rgba(242, 242, 242, 0.6);
+    text-align: center;
+    margin: 0 0 24px 0;
+    font-weight: 400;
+}
+
+/* ========== MESSAGE SECTION ========== */
+.scan-message {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 14px;
+    box-sizing: border-box;
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.scan-message.success {
+    background: #1fdd4b;
+    color: #142117;
+    border: 1px solid #9ae0aa;
+}
+
+.scan-message.error {
+    background: #e3bb37;
+    color: #141310;
+    border: 1px solid #ffeeba;
+}
+
+.fade-out {
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+}
+
+/* ========== FORM ========== */
+.scan-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+/* ========== FORM GROUP ========== */
+.scan-form-group {
+    margin-bottom: 28px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ========== LABELS ========== */
+.scan-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(242, 242, 242, 0.9);
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: block;
+}
+
+/* ========== INPUT FIELDS ========== */
+.scan-input {
+    padding: 14px 16px;
+    background-color: rgba(42, 42, 62, 0.8);
+    border: 1.5px solid rgba(148, 163, 184, 0.25);
+    border-radius: 8px;
+    color: #f2f2f2;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.scan-input::placeholder {
+    color: rgba(242, 242, 242, 0.5);
+}
+
+.scan-input:focus {
+    outline: none;
+    background-color: rgba(42, 42, 62, 0.95);
+    border-color: rgba(0, 255, 200, 0.6);
+    box-shadow: 0 0 12px rgba(0, 255, 200, 0.2);
+}
+
+.scan-input:hover:not(:focus) {
+    border-color: rgba(148, 163, 184, 0.4);
+    background-color: rgba(42, 42, 62, 0.85);
+}
+
+/* ========== BUTTON ========== */
+.scan-button {
+    padding: 14px 28px;
+    background: linear-gradient(135deg, #00ffc8 0%, #00d4aa 100%);
+    color: #1a1a2e;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    box-shadow: 0 4px 12px rgba(0, 255, 200, 0.25);
+}
+
+.scan-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(0, 255, 200, 0.35);
+}
+
+.scan-button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 8px rgba(0, 255, 200, 0.25);
+}
+
+.scan-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.scan-button:focus {
+    outline: none;
+}
+
+/* ========== FOOTER LINK ========== */
+.scan-footer {
+    margin-top: 24px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(148, 163, 184, 0.15);
+    text-align: center;
+    font-size: 14px;
+    color: rgba(242, 242, 242, 0.7);
+}
+
+.scan-footer-link {
+    color: #00ffc8;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.scan-footer-link:hover {
+    color: #00d4aa;
+    text-decoration: underline;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+
+/* Tablet (768px and below) */
+@media (max-width: 768px) {
+    .scan-body {
+        padding: 15px;
+        min-height: 100vh;
+    }
+
+    .scan-container {
+        max-width: 90%;
+    }
+
+    .scan-card {
+        padding: 28px;
+        border-radius: 12px;
+    }
+
+    .scan-heading {
+        font-size: 28px;
+        margin-bottom: 6px;
+    }
+
+    .scan-subtitle {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .scan-form-group {
+        margin-bottom: 24px;
+    }
+
+    .scan-label {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .scan-input {
+        padding: 12px 14px;
+        font-size: 14px;
+    }
+
+    .scan-button {
+        padding: 12px 24px;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+    }
+
+    .scan-message {
+        padding: 10px 14px;
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .scan-footer {
+        font-size: 13px;
+        margin-top: 20px;
+        padding-top: 16px;
+    }
+}
+
+/* Mobile (480px and below) */
+@media (max-width: 480px) {
+    .scan-body {
+        padding: 12px;
+        min-height: 100vh;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .scan-container {
+        max-width: 95%;
+        width: 100%;
+    }
+
+    .scan-card {
+        padding: 24px;
+        border-radius: 12px;
+        margin: 0 auto;
+    }
+
+    .scan-heading {
+        font-size: 24px;
+        margin-bottom: 6px;
+        letter-spacing: -0.3px;
+    }
+
+    .scan-subtitle {
+        font-size: 12px;
+        margin-bottom: 18px;
+    }
+
+    .scan-form-group {
+        margin-bottom: 22px;
+    }
+
+    .scan-label {
+        font-size: 12px;
+        margin-bottom: 6px;
+        font-weight: 600;
+    }
+
+    .scan-input {
+        padding: 11px 13px;
+        font-size: 15px;
+        border-radius: 6px;
+    }
+
+    .scan-input:focus {
+        box-shadow: 0 0 10px rgba(0, 255, 200, 0.2);
+    }
+
+    .scan-button {
+        padding: 12px 20px;
+        font-size: 13px;
+        letter-spacing: 0.5px;
+        border-radius: 6px;
+    }
+
+    .scan-message {
+        padding: 10px 12px;
+        font-size: 12px;
+        margin-bottom: 18px;
+        border-radius: 6px;
+    }
+
+    .scan-footer {
+        font-size: 12px;
+        margin-top: 18px;
+        padding-top: 14px;
+    }
+}
+
+/* Extra small phones (under 350px) */
+@media (max-width: 350px) {
+    .scan-card {
+        padding: 20px;
+    }
+
+    .scan-heading {
+        font-size: 22px;
+        margin-bottom: 4px;
+    }
+
+    .scan-subtitle {
+        font-size: 11px;
+        margin-bottom: 16px;
+    }
+
+    .scan-form-group {
+        margin-bottom: 20px;
+    }
+
+    .scan-input {
+        padding: 10px 12px;
+        font-size: 14px;
+    }
+
+    .scan-button {
+        padding: 11px 18px;
+        font-size: 12px;
+    }
+
+    .scan-message {
+        padding: 9px 11px;
+        font-size: 11px;
+        margin-bottom: 16px;
+    }
+}
